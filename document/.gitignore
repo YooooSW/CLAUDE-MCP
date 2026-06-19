@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+
+# PyInstaller 빌드 부산물
+build/
+dist/
+*.spec
+
+# 인덱스 캐시 (자동 생성, 평문 본문 포함)
+.doc_search_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
